@@ -1,36 +1,59 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Keerthana — Portfolio
 
-## Getting Started
+Personal portfolio site built to showcase my frontend engineering work.
 
-First, run the development server:
+**Live site:** [portfolio-site](https://portfolio-opal-theta-31.vercel.app/)
 
-```bash
+## Stack
+
+- [Next.js 15](https://nextjs.org/) — App Router
+- [TypeScript](https://www.typescriptlang.org/)
+- [Tailwind CSS v4](https://tailwindcss.com/)
+- Deployed on [Vercel](https://vercel.com/)
+
+## Features
+
+- Fully responsive, dark-themed design system built from scratch (no UI library)
+- Animated hero with a typing code-editor effect and cycling role text
+- Content-driven architecture — all copy, projects, skills, and experience live in a single `lib/data.ts` file for easy editing
+- Accessible: visible keyboard focus states, `prefers-reduced-motion` support
+
+## Getting started
+
+\`\`\`bash
+git clone https://github.com/keerthana0403/portfolio.git
+cd portfolio
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+\`\`\`
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) to view it locally.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Project structure
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+\`\`\`
+portfolio/
+  app/
+    layout.tsx      # fonts, metadata
+    page.tsx         # page composition
+    globals.css       # design tokens (colors, theme)
+  components/
+    Nav.tsx
+    Hero.tsx
+    About.tsx
+    Experience.tsx
+    Projects.tsx
+    Skills.tsx
+    Contact.tsx
+    Footer.tsx
+  lib/
+    data.ts          # all site content — edit here, not in components
+\`\`\`
 
-## Learn More
+## Editing content
 
-To learn more about Next.js, take a look at the following resources:
+All text content (roles, experience, projects, skills, contact links) is centralized in `lib/data.ts`. No component files need to change for content updates.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## License
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Personal project — feel free to reference the structure, but please don't reuse the content or design as your own.
